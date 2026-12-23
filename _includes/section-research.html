@@ -1,0 +1,16 @@
+{% for item in include.content %}
+<article class="work-entry" id="{{ item.title | slugify }}">
+  {% if item.image %}
+  <a class="work-image" href="{{ item.link | relative_url }}">
+    <img src="{{ item.image | relative_url }}" alt="{{ item.alt }}" loading="lazy">
+  </a>
+  {% endif %}
+  <div class="work-copy">
+    <h4>{{ item.title }}</h4>
+    <p class="work-meta">{{ item.caption }}</p>
+    <p class="work-title">{{ item.sub_title }}</p>
+    <p>{{ item.description }}</p>
+    {% if item.link %}<a class="work-link" href="{{ item.link | relative_url }}">{{ item.link_text }} <span aria-hidden="true">→</span></a>{% endif %}
+  </div>
+</article>
+{% endfor %}

@@ -8,35 +8,23 @@ The primary content source is [`resume.md`](resume.md). It contains:
 
 - English biography and education background
 - Research interests
-- Three selected work entries
+- Four research papers with figures, demonstrations and results
 - Education and academic record
 
 The website should be updated from `resume.md` first, then reflected in the Jekyll homepage configuration and project pages.
 
 ## Page Structure
 
-The homepage presents three selected works:
+The English profile in [resume.md](resume.md) feeds the copy in [_config.yml](_config.yml). The research list uses [section-research.html](_includes/section-research.html).
 
-1. **LANDER-Nav**
-2. **PhysArtGen**
-3. **A Comprehensive Review and Future Perspectives on Embodied AI Large Models** ([CNKI](https://kns.cnki.net/kcms2/article/abstract?v=29HrapzBqeUlFxl9LlVj7D0SoAvmS7hMnaJplobHmGpQQvmEHBhEeGXZl0j80EwmWOfkEXLpmzpaI5N5x_-aB8i43U0wA_rPHVD5n2vd3A7VV09ywFI18zGbJnM2aO7glbPblNmPWVRubxjTY859mKsCjl3a3c2O-il4Ryr-VSg=&uniplatform=NZKPT))
-
-Only two standalone detail links are intentionally created:
-
-- [`projects/lander-nav/`](projects/lander-nav/) for LANDER-Nav
-- [`projects/physartgen/`](projects/physartgen/) for PhysArtGen
-
-The embodied AI survey remains a concise homepage entry, without a separate detail page.
+- [E3-Nav](projects/lander-nav/index.md) retains its original URL. The page includes three manuscript figures and the RGB and top-down videos.
+- [SFRL](projects/sfrl/index.md) includes the task illustration and framework. The review PDF is excluded.
+- [PhysArtGen](projects/physartgen/index.md) uses a browser-compatible H.264 derivative and links the original HEVC video.
+- The [VLA survey](projects/vla-survey/index.md) includes the architecture taxonomy and a link to the published article on CNKI.
 
 ## Local Assets
 
-The two standalone project pages use local, fixed assets:
-
-- `assets/projects/lander-nav/framework.png`
-- `assets/projects/physartgen/framework.png`
-- `assets/projects/physartgen/demo.mp4`
-
-These assets were copied or rendered into the repository so the GitHub Pages site does not depend on the original external corpus folder.
+Use the corresponding subfolder of `assets/projects/` for figures, video files and posters. Keep local paths, manuscript PDFs and review identifiers out of published content. Review submission status and asset permissions before publishing.
 
 ## Deployment
 

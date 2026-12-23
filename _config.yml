@@ -64,44 +64,44 @@ content:
         </div>
       </div>
 
-  - title: Selected Work
-    layout: list
+  - title: Selected Research
+    layout: research
     content:
-      - layout: top-right
-        title: LANDER-Nav
-        sub_title: Progressive Landmark-Schema Grounding for Open-Vocabulary Navigation
-        caption: Project showcase, first author
+      - title: E3-Nav
+        sub_title: Three-Stage Progressive Grounding for Multi-Granularity Open-Vocabulary Navigation
+        caption: First author · Under review at npj Computer Vision
         link: /projects/lander-nav/
-        link_text: Overview
-        additional_links: []
-        quote: >
-          Landmark-guided reasoning for open-vocabulary embodied navigation.
-        description: |
-          LANDER-Nav explores how an embodied agent can use target, anchor, context, and relation cues from natural language to navigate toward more precise goals in unseen environments.
+        link_text: Watch the two navigation views
+        image: /assets/projects/lander-nav/e3-overview.png
+        alt: Three navigation decisions for identifying a brown armchair near a leather couch
+        description: A robot can find the right chair and still stop on the wrong side of it. E3-Nav grounds a single instruction at three scales, from exploration to instance selection to a reachable viewpoint. Instance-level success rose from 27.8% to 37.5% on detailed multi-goal LangMap tasks.
 
-      - layout: top-right
-        title: PhysArtGen
-        sub_title: Interactive and Physically Controllable Articulated 3D Assets
-        caption: Project showcase, second author
+      - title: SFRL
+        sub_title: See First, Reason Later for Hierarchical Open-Vocabulary Object Navigation with Reinterpretable Scene Memory
+        caption: First author · Under review at CVPR 2027
+        link: /projects/sfrl/
+        link_text: Follow a decision across views
+        image: /assets/projects/sfrl/sfrl-teaser.png
+        alt: A newly observed bathtub changes which sink the robot selects
+        description: What if the decisive clue arrives after the target leaves the frame? SFRL lets an agent reinterpret earlier views as evidence accumulates. With the same vision-language backbone, single-goal success on LangMap rose from 21.2% to 34.9% over 3D-Mem.
+
+      - title: PhysArtGen
+        sub_title: Interactive and Physically Controllable Articulated 3D Assets Generation
+        caption: Second author · Under review at CVPR 2027
         link: /projects/physartgen/
-        link_text: Overview
-        additional_links: []
-        quote: >
-          A related project on articulated 3D assets for embodied simulation.
-        description: |
-          PhysArtGen generates articulated assets that can be assembled into URDF and used for robot interaction in simulation. My work focuses on physical-consistency design, URDF optimization, dataset construction, and evaluation.
+        link_text: Watch the manipulation demo
+        image: /assets/projects/physartgen/framework.png
+        alt: PhysArtGen part generation and URDF assembly
+        description: A drawer puts a 3D generator to the test the moment a robot pulls the handle. PhysArtGen turns text into articulated assets with controllable dimensions and real-world scale. Policies trained in simulation transferred to Franka and xArm robots without fine-tuning.
 
-      - layout: top-right
-        title: Embodied AI Large Models Survey
+      - title: Embodied AI Large Models Survey
         sub_title: A Comprehensive Review and Future Perspectives on Embodied AI Large Models
-        caption: Survey paper, second author
-        link: 'https://kns.cnki.net/kcms2/article/abstract?v=29HrapzBqeUlFxl9LlVj7D0SoAvmS7hMnaJplobHmGpQQvmEHBhEeGXZl0j80EwmWOfkEXLpmzpaI5N5x_-aB8i43U0wA_rPHVD5n2vd3A7VV09ywFI18zGbJnM2aO7glbPblNmPWVRubxjTY859mKsCjl3a3c2O-il4Ryr-VSg=&uniplatform=NZKPT'
-        link_text: CNKI article
-        additional_links: []
-        quote: >
-          A survey of Vision-Language-Action models and embodied AI systems.
-        description: |
-          This survey summarizes VLA model architectures, multimodal fusion, action generation, simulation platforms, datasets, benchmarks, and open challenges in embodied AI.
+        caption: Second author · Published in Radio Engineering
+        link: /projects/vla-survey/
+        link_text: Explore the taxonomy and read the survey
+        image: /assets/projects/vla-survey/architectures.png
+        alt: Action generation and the division of planning and control in VLA models
+        description: How should a robot balance deliberation with split-second control? Our survey compares vision-language-action models along two axes, how they generate motion and how they divide planning from execution. We examine six simulation platforms and eight datasets and benchmarks.
 
 footer_show_references: false
 

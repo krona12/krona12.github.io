@@ -13,26 +13,40 @@ His research interests include embodied intelligence, vision-language navigation
 
 Academic record: weighted GPA 91.64/100, undergraduate rank 4/27, CET-6 578.
 
-## Selected Work
+## Selected Research
 
-### LANDER-Nav
+### E3-Nav
 
-**Project showcase, first author**  
-[Project page](projects/lander-nav/)
+**First author · Under review at npj Computer Vision**
 
-LANDER-Nav explores multi-granularity open-vocabulary navigation. It represents a natural-language navigation goal with target, anchor, context, and relation cues, so that an embodied agent can better reason about objects, landmarks, and stopping viewpoints.
+[Three-Stage Progressive Grounding for Multi-Granularity Open-Vocabulary Navigation](projects/lander-nav/)
+
+A robot can find the right chair and still stop on the wrong side of it. E3-Nav grounds a single instruction at three scales, from exploration to instance selection to a reachable viewpoint. Instance-level success rose from 27.8% to 37.5% on detailed multi-goal LangMap tasks.
+
+### SFRL
+
+**First author · Under review at CVPR 2027**
+
+[See First, Reason Later for Hierarchical Open-Vocabulary Object Navigation with Reinterpretable Scene Memory](projects/sfrl/)
+
+What if the decisive clue arrives after the target leaves the frame? SFRL lets an agent reinterpret earlier views as evidence accumulates. With the same vision-language backbone, single-goal success on LangMap rose from 21.2% to 34.9% over 3D-Mem.
 
 ### PhysArtGen
 
-**Project showcase, second author**  
-[Project page](projects/physartgen/)
+**Second author · Under review at CVPR 2027**
 
-PhysArtGen is a related research project on interactive articulated 3D assets for embodied simulation. I participated in the design of the physical-consistency pipeline, URDF optimization workflow, dataset construction, and experimental evaluation.
+[Interactive and Physically Controllable Articulated 3D Assets Generation](projects/physartgen/)
 
-### A Comprehensive Review and Future Perspectives on Embodied AI Large Models
+A drawer puts a 3D generator to the test the moment a robot pulls the handle. PhysArtGen turns text into articulated assets with controllable dimensions and real-world scale. Policies trained in simulation transferred to Franka and xArm robots without fine-tuning.
 
-**Survey paper, second author**
+### Embodied AI Large Models Survey
 
-This survey reviews Vision-Language-Action models and embodied AI large models, covering model architecture, multimodal fusion, action generation, simulation platforms, datasets, benchmarks, and future challenges. [CNKI article][cnki-embodied-ai-review]
+**Second author · Published in Radio Engineering**
+
+[A Comprehensive Review and Future Perspectives on Embodied AI Large Models](projects/vla-survey/)
+
+How should a robot balance deliberation with split-second control? Our survey compares vision-language-action models along two axes, how they generate motion and how they divide planning from execution. We examine six simulation platforms and eight datasets and benchmarks.
+
+[Read the published survey on CNKI][cnki-embodied-ai-review]
 
 [cnki-embodied-ai-review]: https://kns.cnki.net/kcms2/article/abstract?v=29HrapzBqeUlFxl9LlVj7D0SoAvmS7hMnaJplobHmGpQQvmEHBhEeGXZl0j80EwmWOfkEXLpmzpaI5N5x_-aB8i43U0wA_rPHVD5n2vd3A7VV09ywFI18zGbJnM2aO7glbPblNmPWVRubxjTY859mKsCjl3a3c2O-il4Ryr-VSg=&uniplatform=NZKPT

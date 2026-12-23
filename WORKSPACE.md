@@ -16,32 +16,20 @@ This folder is the working project for Kai Liu's GitHub.io homepage.
 - Enriched English source profile: `resume.md`
 - Repository-facing overview: `README.md`
 - Homepage content configuration: `_config.yml`
-- Reference corpus: `C:\Users\krona\Documents\File\File_Latex\Workspace\resume-chinese -xjtu\corpus`
-- Resume reference: `C:\Users\krona\Documents\File\File_Latex\Workspace\resume-chinese -xjtu\body.tex`
+- Local project evidence stays outside this repository.
 
-## Homepage Structure
+## Page Structure
 
-The homepage presents three selected works:
+The English profile in [resume.md](resume.md) feeds the copy in [_config.yml](_config.yml). The research list uses [section-research.html](_includes/section-research.html).
 
-- LANDER-Nav
-- PhysArtGen
-- Embodied AI Large Models Survey
-
-Only two standalone detail pages are intentionally created:
-
-- `projects/lander-nav/`
-- `projects/physartgen/`
-
-The embodied AI survey remains a homepage entry only.
+- [E3-Nav](projects/lander-nav/index.md) retains its original URL. The page includes three manuscript figures and the RGB and top-down videos.
+- [SFRL](projects/sfrl/index.md) includes the task illustration and framework. The review PDF is excluded.
+- [PhysArtGen](projects/physartgen/index.md) uses a browser-compatible H.264 derivative and links the original HEVC video.
+- The [VLA survey](projects/vla-survey/index.md) includes the architecture taxonomy and a link to the published article on CNKI.
 
 ## Local Assets
 
-- `assets/profile.png`
-- `assets/projects/lander-nav/framework.png`
-- `assets/projects/physartgen/framework.png`
-- `assets/projects/physartgen/demo.mp4`
-
-These assets are copied or rendered into the repository so the site does not depend on the original corpus path.
+Use the corresponding subfolder of `assets/projects/` for figures, video files and posters. Keep local paths, manuscript PDFs and review identifiers out of published content. Review submission status and asset permissions before publishing.
 
 ## Deployment Note
 
